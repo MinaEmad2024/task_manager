@@ -1,0 +1,16 @@
+0, Task_name, duration, outcome, location, deadline, task_category
+1, 29, b, c, s, 29-01-2025, Family
+2, 30, b, c, s, '', Family
+3, 31, b, c, s, 31-01-2025, Home
+4, 31, b, c, s, 31-01-2025, Home
+5,a,b,c,d,31-01-2025,Family
+6,XX,b,c,50,03-02-2025,Family
+7,,,,,,
+8,,,,,,
+9,,,,,,
+10,a,a,s,s,,
+11,a,b,q,,,
+12,a,a,a,a,31-01-2025,Home
+13,go,25,success,,31-03-2025,Home
+14,q,w,e,dd,31-03-2025,bus
+15,omny,66,get hifi,,30-10-2025,pharmacy

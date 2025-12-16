@@ -1,0 +1,11 @@
+.venv
+custom_check_box.py
+__pycache__
+
+assets
+legacy
+build
+storage 
+Recording 2025-03-22 091117.mp4
+screenshot.mp4
+pyproject.toml
